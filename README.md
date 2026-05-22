@@ -76,13 +76,13 @@ Before you start, make sure you have the following installed on your computer:
 This downloads the project code to your computer.
 
 ```bash
-git clone https://github.com/<your-username>/devops-lms.git
+git clone https://github.com/<your-username>/improving-everyday.git
 ```
 
 **2. Enter the project folder**
 
 ```bash
-cd devops-lms
+cd improving-everyday
 ```
 
 **3. Install dependencies**
